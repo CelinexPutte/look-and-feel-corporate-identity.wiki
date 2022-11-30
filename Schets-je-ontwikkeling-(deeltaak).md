@@ -3,6 +3,9 @@ Deze deeltaak hoort bij sprint 4 Look and feel. Dit is een deeltaak die je indiv
 # Opdracht
 Maak een praatplaat waarin je jouw ontwikkeling van de afgelopen sprints en waar je naartoe wil in de komende sprints, laat zien. Je maakt een tekening (praatplaat) in de vorm van een metafoor die laat zien hoe je zelf naar deze ontwikkeling kijkt. Je gebruikt de praatplaat als uitgangspunt voor een individueel gesprek met jouw squad leader/coach.
 
+# Doel
+Je reflecteert op de afgelopen periode en brengt in kaart wat er goed gaat en wat er beter kan.
+
 # Uitwerking
 ## Verzamelen van informatie voor jouw praatplaat
 Als eerste heb ik mezelf de volgende vragen gesteld:
