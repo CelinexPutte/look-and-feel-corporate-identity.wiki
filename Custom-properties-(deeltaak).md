@@ -14,4 +14,4 @@ De structuur in mijn CSS bestand volgt in de grote lijnen de volgorde in mijn HT
 ## Container en media queries
 Zoals ik net al benoemde, maak ik gebruik van media queries. Mijn ontwerp is gebaseerd op desktop, dus moest ik aanpassingen maken voor kleineren schermen. Momenteel heb ik 1 breakpoint waar veel veranderd en een paar voor kleine aanpassingen.
 
-(nog stukje container queries)
+Ik heb mij nog niet verder verdiept in container queries.
